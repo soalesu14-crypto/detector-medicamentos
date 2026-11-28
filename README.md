@@ -1,9 +1,7 @@
-# Detector de empaques de medicamentos falsificados (demo académica)
+# DETECTOR DE MEDICAMENTOS FALSOS
 
-Proyecto de Inteligencia Artificial Aplicada · Universidad de Lima.
+Proyecto de Visión Computacional · Grupo 2
 
-Clasifica la foto de un empaque como *original* o *posible falsificado* con una red neuronal (ResNet18)
-entrenada con un dataset **simulado**. Es solo una demostración: **no sirve para decidir si un medicamento
-real es seguro**. Ante cualquier duda, consulta a un químico farmacéutico o a la autoridad sanitaria.
+Clasifica la foto de un empaque de un medicamento como original o falsificado mediante una foto. (Tener en cuenta que es solo un modelo de prueba, y para la correcta verificación de medicamentos se debe consultar con un falmaceútico o autoridad saniaria)
 
 Archivos: `app.py` (interfaz Streamlit), `modelo.py` (carga y predicción), `modelo_falsificados.pt` (pesos).
